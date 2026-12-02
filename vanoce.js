@@ -168,7 +168,7 @@ function vytvorKartu(b, target) {
 
     const ulozenaData = ulozeny.eans || [];
 
-    for (let i = 0; i < 10; i++) {
+    for (let i = 0; i < 15; i++) {
       const row = document.createElement("div");
       row.className = "balicek-row";
 
